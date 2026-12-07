@@ -16,7 +16,7 @@ Outside size 112.6 × 104.6 × 31.6 mm.
 | M3 self-tapping screw (optional) | up to 4 | fixes the board to the inner standoffs |
 | Rubber feet, up to Ø12.7 mm | 4 | stick into the Ø13 × 0.5 mm pockets |
 
-Tools: 2.5 mm hex key (or the driver for your screw heads). Optional: 2.5 mm drill to clean the pilot holes.
+Tools: 2 mm hex key for ISO 7380 button heads (2.5 mm for socket heads). Optional: 2.5 mm drill to clean the pilot holes.
 
 ## 1. Printing
 1. Load `print/openaars-case-tray.stl` and `print/openaars-case-lid.stl` in your slicer.
