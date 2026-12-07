@@ -48,7 +48,7 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 ## Features
 - Vent grille on the lid top over the FPGA (13 through-slots) and vents in both side walls.
 - 3 mm free space above the FPGA cooling block.
-- Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1).
+- Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1), each marked with an engraved ring.
 - Opening above the 1×4 programming header: a Dupont debug cable plugs in with the lid closed.
 - Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2);
   "Open AARS" and the logo on top, "Open AARS" on the bottom.
