@@ -1,51 +1,73 @@
-# Open AARS case (qmtech-minimig board)
+# Open AARS case
 
-3D-printable two-part case for the Open AARS (Adaptive Amiga Retro System) board.
+3D-printable two-part case for the **Open AARS** (Adaptive Amiga Retro System) FPGA board
+(qmtech-minimig main board with the QMTech core board).
 Outside size 112.6 × 104.6 × 31.6 mm.
 
-## print/ — ready to slice
-| File | Orientation | Notes |
+![Exploded view: tray, board and lid](docs/exploded-view.png)
+
+*Exploded view: tray (bottom), main board with core board and FPGA cooler, lid (top).*
+
+## What you need
+| Item | Quantity | Notes |
 |---|---|---|
-| `openaars-case-tray.stl` | bottom on the bed | no supports |
-| `openaars-case-lid.stl`  | already flipped: lid top on the bed | no supports |
+| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 39 g |
+| M3 × 16 screw, button head (ISO 7380) or socket head | 4 | inserted from below |
+| M3 self-tapping screw (optional) | up to 4 | fixes the board to the inner standoffs |
+| Rubber feet, up to Ø12.7 mm | 4 | stick into the Ø13 × 0.5 mm pockets |
 
-Print the parts one after the other, closed side down, walls up.
+Tools: 2.5 mm hex key (or the driver for your screw heads). Optional: 2.5 mm drill to clean the pilot holes.
 
-Checks done on these files:
-- closed, manifold meshes (no open edges, flipped or zero-area triangles); volumes match the CAD within 0.02 %;
-- slice in OrcaSlicer 2.5.1 without warnings or supports (0.4 mm nozzle, 0.2 mm layers; tray ≈ 32 g, lid ≈ 39 g);
-- layer-by-layer width check: no wall narrower than 0.85 mm (2 lines at 0.42–0.45 mm, Prusa / Elegoo defaults).
-  Thinnest walls: lid lip 1.0 mm, tray alignment rim 0.9 mm, case walls and top 2.0 mm.
-  Only the material between engraved letters is narrower, which is normal for engraved text.
+## 1. Printing
+1. Load `print/openaars-case-tray.stl` and `print/openaars-case-lid.stl` in your slicer.
+   They are already oriented: **closed side on the bed, walls pointing up**. Do not rotate them.
+2. Slicer settings (Prusa, Elegoo and similar printers with a 0.4 mm nozzle):
+   - layer height 0.2 mm, 3 walls / perimeters, 15–20 % infill;
+   - **supports off** — none are needed;
+   - **elephant-foot compensation on** (≈ 0.1–0.2 mm): the logo and labels on the bed side are 0.6 mm wide engraved lines.
+3. Print the parts one after the other (or side by side on a bed of at least 230 mm).
+4. Material: PETG handles the FPGA heat best; PLA is fine with the ventilation as designed.
 
-Suggested: PETG or PLA, 0.2 mm layers, 3 walls, 15–20 % infill, elephant-foot compensation on
-(engraved logo and labels on the bed side are 0.6 mm lines).
+## 2. Check the printed parts
+1. Press the **Reset** and **OSD** tabs on the lid: they should flex and spring back.
+2. Try the lid on the empty tray: it should slide over the lip on the tray with a light push.
+   If it is too tight, lightly sand the outside of the tray lip.
+
+## 3. Assembly
+1. *Optional:* put the main board in the tray and fix it with self-tapping M3 screws in the
+   4 standoffs that will end up under the core board.
+2. Plug the core board onto the main board.
+3. Lay the board in the tray: the connectors drop into their openings in the tray wall.
+4. Put the lid on: the lip on the tray aligns it, and the connectors fit into the openings in the lid.
+5. Turn the case over and fit the 4 M3 × 16 screws: two go through the free mounting holes of the board
+   (left side), two through the corner towers on the right. Tighten gently — they cut their own thread.
+6. Stick the rubber feet into the 4 pockets.
+
+Tip: if the case will be opened often, drill the lid's pilot holes out for M3 heat-set inserts.
 
 ## Features
-- Vent grille on the lid top: 13 through-slots over the FPGA, continued by 4 blind grooves; side vents left and right.
+- Vent grille on the lid top over the FPGA (13 through-slots, continued by 4 blind grooves) and vents in both side walls.
 - 3 mm free space above the FPGA cooling block.
-- Two flex-tab buttons in the lid: "Reset" (SW2) and "OSD" (SW1).
-- Opening above the 1×4 programming header for a debug cable.
-- Labels: "DF0:" (SD card), "Port 2" / "Port 1" (DE-9), "Keyboard" / "Mouse" (PS/2), "Open AARS" and the logo on top,
-  "Open AARS" on the bottom. Inside the lid: a Guru Meditation box and the maker's name.
-- Lip on the tray that aligns the lid; 4 pockets for rubber feet.
+- Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1).
+- Opening above the 1×4 programming header: a Dupont debug cable plugs in with the lid closed.
+- Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2);
+  "Open AARS" and the logo on top, "Open AARS" on the bottom.
+- Inside the lid: a Guru Meditation box and the maker's name.
 
-## Hardware
-- 4 × M3 × 16 button head (ISO 7380) or socket head, inserted from below, self-tapping into Ø2.6 mm pilot holes
-  (drill out for M3 heat-set inserts if the case will be opened often).
-- Optional: M3 self-tapping screws for the 4 standoffs under the core board.
-- 4 × rubber feet up to Ø12.7 mm (pockets Ø13 × 0.5 mm).
+## Printability checks (done on the files in `print/`)
+- Closed, manifold meshes (no open edges, flipped or zero-area triangles); volumes match the CAD within 0.02 %.
+- Slice in OrcaSlicer 2.5.1 without warnings or supports.
+- Layer-by-layer width check: no wall narrower than 0.85 mm (two lines at 0.42–0.45 mm).
+  Thinnest walls: lid lip 1.0 mm, tray rim 0.9 mm; walls, top and bottom 2.0 mm.
+  Only the material between engraved letters is narrower, which is normal for engraved text.
 
-## Assembly
-1. Optional: screw the board to the 4 inner standoffs.
-2. Plug in the core board.
-3. Put the lid on (the lip on the tray aligns it).
-4. Fit the 4 screws from below, then the feet.
-
-## source/
-- `minimig-case.sc` — SolidCraft design (parametric timeline); `minimig-case.step`, `minimig-case.3mf`,
-  and STLs in the design's own orientation.
-- `qmtech-minimig-pcb.step` — the board model the case was fitted to.
-- `LiberationSans-Bold.ttf` — font of the labels. The `.sc` refers to a temporary copy of it;
-  if the label sketches don't rebuild, point them at this file.
-- `logo.svg` — the goatse_01 logo as imported.
+## Files
+| Path | Contents |
+|---|---|
+| `print/` | print-oriented STLs (use these) |
+| `source/minimig-case.sc` | SolidCraft design with the full parametric history |
+| `source/minimig-case.step`, `.3mf`, `-tray.stl`, `-lid.stl` | exports in the design's own orientation |
+| `source/qmtech-minimig-pcb.step` | the board model the case was fitted to |
+| `source/LiberationSans-Bold.ttf` | label font; if the label sketches in the `.sc` don't rebuild, point them at this file |
+| `source/logo.svg` | the project logo as imported |
+| `docs/exploded-view.png` | the picture above |
