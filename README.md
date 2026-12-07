@@ -46,7 +46,7 @@ Tools: 2 mm hex key for ISO 7380 button heads (2.5 mm for socket heads). Optiona
 Tip: if the case will be opened often, drill the lid's pilot holes out for M3 heat-set inserts.
 
 ## Features
-- Vent grille on the lid top over the FPGA (13 through-slots, continued by 4 blind grooves) and vents in both side walls.
+- Vent grille on the lid top over the FPGA (13 through-slots) and vents in both side walls.
 - 3 mm free space above the FPGA cooling block.
 - Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1).
 - Opening above the 1×4 programming header: a Dupont debug cable plugs in with the lid closed.
