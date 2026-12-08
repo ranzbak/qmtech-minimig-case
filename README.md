@@ -50,7 +50,7 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 - 3 mm free space above the FPGA cooling block.
 - Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1), each marked with an engraved ring.
 - Opening above the 1×4 programming header: a Dupont debug cable plugs in with the lid closed.
-- Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2);
+- Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2), `Power` (USB-C), `HDMI` and a ♫ note (audio);
   "Open AARS" and the logo on top, "Open AARS" on the bottom.
 - Inside the lid: a Guru Meditation box and the maker's name.
 
