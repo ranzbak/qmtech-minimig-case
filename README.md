@@ -59,10 +59,12 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 
 ## Printability checks (done on the files in `print/`)
 - Closed, manifold meshes (no open edges, flipped or zero-area triangles); volumes match the CAD within 0.02 %.
-- Slice in OrcaSlicer 2.5.1 without warnings or supports.
+- Slice in OrcaSlicer 2.5.1 without warnings or supports (lid ≈ 45.6 g at 2 walls, 20 % infill).
 - Layer-by-layer width check: no wall narrower than 0.85 mm (two lines at 0.42–0.45 mm).
   Thinnest walls: lid lip 1.0 mm, tray rim 0.9 mm; walls, top and bottom 2.0 mm.
-  Only the material between engraved letters is narrower, which is normal for engraved text.
+  Narrower spots: the material between engraved letters (normal for engraved text) and the 0.58 mm webs
+  between the four LED holes; those webs may print thin or break through, which is harmless:
+  clear rods that touch don't leak light into each other.
 
 ## Files
 | Path | Contents |
