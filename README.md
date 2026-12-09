@@ -11,10 +11,11 @@ Outside size 112.6 × 104.6 × 35.6 mm.
 ## What you need
 | Item | Quantity | Notes |
 |---|---|---|
-| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 44 g |
+| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 45 g |
 | M3 × 16 screw, button head (ISO 7380) or socket head | 4 | inserted from below |
 | M3 self-tapping screw (optional) | up to 4 | fixes the board to the inner standoffs |
 | Rubber feet, up to Ø12.7 mm | 4 | stick into the Ø13 × 0.5 mm pockets |
+| Clear acrylic (PMMA) rod Ø3 mm (optional) | 4 × ≈ 25 mm | light pipes for the 4 LEDs; cut to length, push into the holes |
 
 Tools: 2 mm hex key for ISO 7380 button heads (2.5 mm for socket heads). Optional: 2.5 mm drill to clean the pilot holes.
 
@@ -48,7 +49,8 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 ## Features
 - Vent grille on the lid top over the FPGA (13 through-slots) and vents in both side walls.
 - 4.3 mm free space above the FPGA cooler (12 mm tall, measured from the core board); the lid ceiling is 16.3 mm above the core board.
-- Flex-tab buttons for **Reset** (SW1, rear tab) and **OSD** (SW2, front tab), each marked with an engraved ring.
+- Flex-tab buttons for **Reset** (SW1, rear tab) and **OSD** (SW2, front tab), 18 mm long and hinged towards the left edge, each marked with an engraved ring.
+- Four Ø3 mm holes with guide tubes above the main board's LEDs (D4–D7): push in clear Ø3 mm rods as light pipes.
 - Opening above the core board's 6-pin JTAG header (J1): a Dupont JTAG cable plugs in with the lid closed.
 - Paperclip hole (Ø3 mm, with a guide tube) above the core board's PROG_B button (SW1), to reload the FPGA.
 - Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2), `Power` (USB-C), `HDMI` and a ♫ note (audio);
