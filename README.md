@@ -11,7 +11,7 @@ Outside size 112.6 × 104.6 × 35.6 mm.
 ## What you need
 | Item | Quantity | Notes |
 |---|---|---|
-| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 45 g |
+| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 47 g |
 | M3 × 16 screw, button head (ISO 7380) or socket head | 4 | inserted from below |
 | M3 self-tapping screw (optional) | up to 4 | fixes the board to the inner standoffs |
 | Rubber feet, up to Ø12.7 mm | 4 | stick into the Ø13 × 0.5 mm pockets |
@@ -52,6 +52,7 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 - Flex-tab buttons for **Reset** (SW1, rear tab) and **OSD** (SW2, front tab), 18 mm long and hinged towards the left edge, each marked with an engraved ring.
 - Four Ø3 mm holes with guide tubes above the main board's LEDs (D4–D7): push in clear Ø3 mm rods as light pipes.
 - Opening above the core board's 6-pin JTAG header (J1): a Dupont JTAG cable plugs in with the lid closed.
+  A 19.6 × 6.8 mm funnel narrows to a 16.6 × 3.8 mm guide shaft that ends 2.2 mm above the header and leads the plug onto the pins.
 - Paperclip hole (Ø3 mm, with a guide tube) above the core board's PROG_B button (SW1), to reload the FPGA.
 - Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2), `Power` (USB-C), `HDMI` and a ♫ note (audio);
   "Open AARS" and the logo on top, "Open AARS" on the bottom.
@@ -59,7 +60,7 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 
 ## Printability checks (done on the files in `print/`)
 - Closed, manifold meshes (no open edges, flipped or zero-area triangles); volumes match the CAD within 0.02 %.
-- Slice in OrcaSlicer 2.5.1 without warnings or supports (lid ≈ 45.6 g at 2 walls, 20 % infill).
+- Slice in OrcaSlicer 2.5.1 without warnings or supports (lid ≈ 47.0 g at 2 walls, 20 % infill).
 - Layer-by-layer width check: no wall narrower than 0.85 mm (two lines at 0.42–0.45 mm).
   Thinnest walls: lid lip 1.0 mm, tray rim 0.9 mm; walls, top and bottom 2.0 mm.
   Narrower spots: the material between engraved letters (normal for engraved text) and the 0.58 mm webs
