@@ -2,7 +2,7 @@
 
 3D-printable two-part case for the **Open AARS** (Adaptive Amiga Retro System) FPGA board
 (qmtech-minimig main board with the QMTECH Artix-7 XC7A100T core board).
-Outside size 112.6 × 104.6 × 31.6 mm.
+Outside size 112.6 × 104.6 × 35.6 mm.
 
 ![Exploded view: tray, board and lid](docs/exploded-view.png)
 
@@ -11,7 +11,7 @@ Outside size 112.6 × 104.6 × 31.6 mm.
 ## What you need
 | Item | Quantity | Notes |
 |---|---|---|
-| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 39 g |
+| Printed tray and lid | 1 each | PLA or PETG, ≈ 32 g + 44 g |
 | M3 × 16 screw, button head (ISO 7380) or socket head | 4 | inserted from below |
 | M3 self-tapping screw (optional) | up to 4 | fixes the board to the inner standoffs |
 | Rubber feet, up to Ø12.7 mm | 4 | stick into the Ø13 × 0.5 mm pockets |
@@ -47,8 +47,8 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 
 ## Features
 - Vent grille on the lid top over the FPGA (13 through-slots) and vents in both side walls.
-- 3 mm free space above an FPGA heatsink of up to 6.9 mm (9.3 mm above the core board).
-- Flex-tab buttons for **Reset** (SW2) and **OSD** (SW1), each marked with an engraved ring.
+- 4.3 mm free space above the FPGA cooler (12 mm tall, measured from the core board); the lid ceiling is 16.3 mm above the core board.
+- Flex-tab buttons for **Reset** (SW1, rear tab) and **OSD** (SW2, front tab), each marked with an engraved ring.
 - Opening above the core board's 6-pin JTAG header (J1): a Dupont JTAG cable plugs in with the lid closed.
 - Paperclip hole (Ø3 mm, with a guide tube) above the core board's PROG_B button (SW1), to reload the FPGA.
 - Labels: `DF0:` (SD card), `Port 2` / `Port 1` (DE-9 joysticks), `Keyboard` / `Mouse` (PS/2), `Power` (USB-C), `HDMI` and a ♫ note (audio);
@@ -68,7 +68,7 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
 | `print/` | print-oriented STLs (use these) |
 | `source/minimig-case.sc` | SolidCraft design with the full parametric history |
 | `source/minimig-case.step`, `.3mf`, `-tray.stl`, `-lid.stl` | exports in the design's own orientation |
-| `source/qmtech-minimig-pcb.step` | the board model the case was fitted to; the XC7A100T core board in it is modelled from the QMTECH user manual's dimension drawing (heatsink and part heights estimated) |
+| `source/qmtech-minimig-pcb.step` | the board model the case was fitted to; the XC7A100T core board in it is modelled from the QMTECH user manual's dimension drawing (cooler height measured; its footprint and other part heights estimated) |
 | `source/LiberationSans-Bold.ttf` | label font; if the label sketches in the `.sc` don't rebuild, point them at this file |
 | `source/logo.svg` | the project logo as imported |
 | `docs/exploded-view.png` | the picture above |
