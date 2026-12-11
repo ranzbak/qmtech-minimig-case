@@ -76,8 +76,8 @@ Tip: if the case will be opened often, drill the lid's pilot holes out for M3 he
   the back wall 1.1 mm along the core-board relief. Narrower on purpose: the knock-out panel (0.8 mm) and its hinge
   (0.4 mm), and the material between engraved letters (normal for engraved text).
 - Interference check against the board's 3D model: no contact except the DB-23 connector with the knock-out panel,
-  which is removed when that connector is fitted. The micro-USB and HDMI connectors have no 3D model in the board
-  file; their openings were placed from the footprints.
+  which is removed when that connector is fitted. The micro-USB connector's model is surfaces only, which the check
+  cannot see; its outline sits centred in the `Power` opening with about 2 mm clearance all round.
 
 ## Files
 | Path | Contents |
